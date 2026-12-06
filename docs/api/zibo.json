@@ -1,7 +1,7 @@
 {
   "source": "zibo",
-  "updatedAt": "2026-12-06T16:57:17.443Z",
-  "count": 5,
+  "updatedAt": "2026-12-06T23:12:56.024Z",
+  "count": 10,
   "items": [
     {
       "rank": 1,
@@ -32,6 +32,36 @@
       "title": "淄博市205万余亩秋粮收获已超八成",
       "url": "http://www.zbnews.net/content/2026-10/10/content_3203924.html",
       "meta": "zbnews.net"
+    },
+    {
+      "rank": 1,
+      "title": "宝藏山东“悦”山河丨千年文脉融入烟火日常 _淄博_ 文旅焕发新活力",
+      "url": "http://baijiahao.baidu.com/s?id=1883428424786205001&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 2,
+      "title": "发现宝藏山东|_淄博_:齐风未远 烟火正温",
+      "url": "https://baijiahao.baidu.com/s?id=1883525335034037239&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 3,
+      "title": "千城百县看中国丨山东 _淄博_:琉璃潮玩焕新出圈",
+      "url": "http://baijiahao.baidu.com/s?id=1883366890802267758&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 4,
+      "title": "淄博市_ 博物馆一展览展期将延长至2027年3月中旬",
+      "url": "http://baijiahao.baidu.com/s?id=1883796349486668108&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 5,
+      "title": "淄博_ 这80个村将改造提升,出资1.4亿元,计划本月开工",
+      "url": "https://baijiahao.baidu.com/s?id=1883458422243152267&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
     }
   ],
   "sections": [
@@ -74,7 +104,38 @@
     {
       "key": "province",
       "title": "省级媒体里的淄博",
-      "items": []
+      "items": [
+        {
+          "rank": 1,
+          "title": "宝藏山东“悦”山河丨千年文脉融入烟火日常 _淄博_ 文旅焕发新活力",
+          "url": "http://baijiahao.baidu.com/s?id=1883428424786205001&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 2,
+          "title": "发现宝藏山东|_淄博_:齐风未远 烟火正温",
+          "url": "https://baijiahao.baidu.com/s?id=1883525335034037239&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 3,
+          "title": "千城百县看中国丨山东 _淄博_:琉璃潮玩焕新出圈",
+          "url": "http://baijiahao.baidu.com/s?id=1883366890802267758&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 4,
+          "title": "淄博市_ 博物馆一展览展期将延长至2027年3月中旬",
+          "url": "http://baijiahao.baidu.com/s?id=1883796349486668108&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 5,
+          "title": "淄博_ 这80个村将改造提升,出资1.4亿元,计划本月开工",
+          "url": "https://baijiahao.baidu.com/s?id=1883458422243152267&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        }
+      ]
     }
   ]
 }
