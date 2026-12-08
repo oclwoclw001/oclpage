@@ -1,7 +1,7 @@
 {
   "source": "zibo",
-  "updatedAt": "2026-12-07T21:41:04.606Z",
-  "count": 10,
+  "updatedAt": "2026-12-08T07:31:07.593Z",
+  "count": 5,
   "items": [
     {
       "rank": 1,
@@ -32,36 +32,6 @@
       "title": "淄博市205万余亩秋粮收获已超八成",
       "url": "http://www.zbnews.net/content/2026-10/10/content_3203924.html",
       "meta": "zbnews.net"
-    },
-    {
-      "rank": 1,
-      "title": "深耕消化内科四十载 _淄博_ 消化内科名医坐诊莲池医院",
-      "url": "http://baijiahao.baidu.com/s?id=1883885632349367586&wfr=spider&for=pc",
-      "meta": "baijiahao.baidu.com"
-    },
-    {
-      "rank": 2,
-      "title": "淄博_ 市开展宪法宣传周活动集锦",
-      "url": "https://baijiahao.baidu.com/s?id=1883883232388727349&wfr=spider&for=pc",
-      "meta": "baijiahao.baidu.com"
-    },
-    {
-      "rank": 3,
-      "title": "淄博_ 市第四人民医院在全省“儒医争锋”医学科普作品比赛斩获佳绩",
-      "url": "https://baijiahao.baidu.com/s?id=1883885712128310433&wfr=spider&for=pc",
-      "meta": "baijiahao.baidu.com"
-    },
-    {
-      "rank": 4,
-      "title": "山东省 _淄博市_ 公布食品安全领域突出问题专项整治典型案例(第二十三...",
-      "url": "http://baijiahao.baidu.com/s?id=1883907300720474108&wfr=spider&for=pc",
-      "meta": "baijiahao.baidu.com"
-    },
-    {
-      "rank": 5,
-      "title": "淄博_ 价格指数解读",
-      "url": "http://news.10jqka.com.cn/20261207/c682615325.shtml",
-      "meta": "news.10jqka.com.cn"
     }
   ],
   "sections": [
@@ -104,38 +74,7 @@
     {
       "key": "province",
       "title": "省级媒体里的淄博",
-      "items": [
-        {
-          "rank": 1,
-          "title": "深耕消化内科四十载 _淄博_ 消化内科名医坐诊莲池医院",
-          "url": "http://baijiahao.baidu.com/s?id=1883885632349367586&wfr=spider&for=pc",
-          "meta": "baijiahao.baidu.com"
-        },
-        {
-          "rank": 2,
-          "title": "淄博_ 市开展宪法宣传周活动集锦",
-          "url": "https://baijiahao.baidu.com/s?id=1883883232388727349&wfr=spider&for=pc",
-          "meta": "baijiahao.baidu.com"
-        },
-        {
-          "rank": 3,
-          "title": "淄博_ 市第四人民医院在全省“儒医争锋”医学科普作品比赛斩获佳绩",
-          "url": "https://baijiahao.baidu.com/s?id=1883885712128310433&wfr=spider&for=pc",
-          "meta": "baijiahao.baidu.com"
-        },
-        {
-          "rank": 4,
-          "title": "山东省 _淄博市_ 公布食品安全领域突出问题专项整治典型案例(第二十三...",
-          "url": "http://baijiahao.baidu.com/s?id=1883907300720474108&wfr=spider&for=pc",
-          "meta": "baijiahao.baidu.com"
-        },
-        {
-          "rank": 5,
-          "title": "淄博_ 价格指数解读",
-          "url": "http://news.10jqka.com.cn/20261207/c682615325.shtml",
-          "meta": "news.10jqka.com.cn"
-        }
-      ]
+      "items": []
     }
   ]
 }
