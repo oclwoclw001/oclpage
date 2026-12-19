@@ -1,7 +1,7 @@
 {
   "source": "zibo",
-  "updatedAt": "2026-12-18T23:30:39.166Z",
-  "count": 5,
+  "updatedAt": "2026-12-19T19:42:00.674Z",
+  "count": 10,
   "items": [
     {
       "rank": 1,
@@ -32,6 +32,36 @@
       "title": "淄博市205万余亩秋粮收获已超八成",
       "url": "http://www.zbnews.net/content/2026-10/10/content_3203924.html",
       "meta": "zbnews.net"
+    },
+    {
+      "rank": 1,
+      "title": "逛周村古商城,拐个弯就到西藏?_淄博_、昂仁联手造了个藏式小院",
+      "url": "https://baijiahao.baidu.com/s?id=1884998239218411139&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 2,
+      "title": "齐鲁医药学院在 _淄博_ 市首届放射学中青年医师科普演讲大赛获二等奖",
+      "url": "https://baijiahao.baidu.com/s?id=1884966798056814970&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 3,
+      "title": "建行 _淄博_ 颜山支行:寒天有暖意 残币见初心",
+      "url": "https://baijiahao.baidu.com/s?id=1884992535377635792&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 4,
+      "title": "淄博_ 人注意!这项重要缴费月底截止,逾期无法补缴",
+      "url": "http://baijiahao.baidu.com/s?id=1884990056167098918&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
+    },
+    {
+      "rank": 5,
+      "title": "企业开证明不再“跑马拉松”,_淄博_ 用一份信用报告替代50多个领域证明",
+      "url": "https://baijiahao.baidu.com/s?id=1884413417929368864&wfr=spider&for=pc",
+      "meta": "baijiahao.baidu.com"
     }
   ],
   "sections": [
@@ -74,7 +104,38 @@
     {
       "key": "province",
       "title": "省级媒体里的淄博",
-      "items": []
+      "items": [
+        {
+          "rank": 1,
+          "title": "逛周村古商城,拐个弯就到西藏?_淄博_、昂仁联手造了个藏式小院",
+          "url": "https://baijiahao.baidu.com/s?id=1884998239218411139&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 2,
+          "title": "齐鲁医药学院在 _淄博_ 市首届放射学中青年医师科普演讲大赛获二等奖",
+          "url": "https://baijiahao.baidu.com/s?id=1884966798056814970&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 3,
+          "title": "建行 _淄博_ 颜山支行:寒天有暖意 残币见初心",
+          "url": "https://baijiahao.baidu.com/s?id=1884992535377635792&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 4,
+          "title": "淄博_ 人注意!这项重要缴费月底截止,逾期无法补缴",
+          "url": "http://baijiahao.baidu.com/s?id=1884990056167098918&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        },
+        {
+          "rank": 5,
+          "title": "企业开证明不再“跑马拉松”,_淄博_ 用一份信用报告替代50多个领域证明",
+          "url": "https://baijiahao.baidu.com/s?id=1884413417929368864&wfr=spider&for=pc",
+          "meta": "baijiahao.baidu.com"
+        }
+      ]
     }
   ]
 }
